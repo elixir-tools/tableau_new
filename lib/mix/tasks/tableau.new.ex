@@ -97,7 +97,7 @@ defmodule Mix.Tasks.Tableau.New do
     Mix.Generator.create_file(Path.join(app, "_wip/.keep"), "")
 
     Mix.Generator.create_file(Path.join(app, "_posts/.keep"), "")
-    Mix.Generator.create_file(Path.join(app, "_draft/.keep"), "")
+    Mix.Generator.create_file(Path.join(app, "_drafts/.keep"), "")
 
     Mix.Generator.create_file(Path.join(app, "extra/.keep"), "")
 
