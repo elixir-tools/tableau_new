@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.3](https://github.com/elixir-tools/tableau_new/compare/v2.0.2...v2.0.3) (2026-12-16)
+
+
+### Bug Fixes
+
+* generate `_drafts` directory instead of `_draft` ([#52](https://github.com/elixir-tools/tableau_new/issues/52)) ([e9ba640](https://github.com/elixir-tools/tableau_new/commit/e9ba640a9fe8378c5c9595d177f7c1f9f0271d06))
+
 ## [2.0.2](https://github.com/elixir-tools/tableau_new/compare/v2.0.1...v2.0.2) (2026-03-19)
 
 
