@@ -101,7 +101,8 @@ defmodule Mix.Tasks.Tableau.New do
 
     Mix.Generator.create_file(Path.join(app, "extra/.keep"), "")
 
-    for source <- Path.wildcard(Path.join(templates, "primary/**/*.{ex,exs}")) do
+    for source <- Path.wildcard(Path.join(templates, "primary/**/*.{ex,exs}")),
+        source != Path.join(templates, "primary/formatter.exs") do
       copy_templates(source, templates, "primary", app, assigns)
     end
 
